@@ -1,0 +1,33 @@
+```javascript
+{
+  entities: {
+    companies: {
+      1: {
+        id: 1,
+        name: Apple,
+        ticker: AAPL
+        description: '... is an American multinational technology company...',
+        price: '$50.00'
+      },
+      2: {
+        id: 2,
+        name: Facebook,
+        ticker: FB,
+        description: '... is an American online social media and socialnetworking service...',
+        price: '$100.00'
+      },
+      3: {
+        id: 3,
+        name: Zoom Video Communications,
+        ticker: ZM,
+        description: '... that provides remote conferencing services using cloud computing...',
+        price: '$60.00'
+      }
+    },
+    users: {
+      id: 14, 
+      username: 'chris510'
+      
+    }
+  }
+}
