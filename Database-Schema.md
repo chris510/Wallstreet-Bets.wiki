@@ -19,13 +19,16 @@ index on `email`, `unique: true`
 index on `session_token`, `unique: true`
 <br/>
 
+### `portfolio`
+
 ### `companies`
 | **column name** | **data type** |    **details**    |
 |:-----------:|:---------:|:-------------------------:|
+|    `id`     |   integer |   not null, primary key   |
 |   `name`    |   string  | not null, indexed, unique |
 |  `ticker`   |   string  | not null, indexed, unique |
 |`description`|   string  |          not null         |
-|  `price`   |  t.float  |      not null, indexed     |
+|  `price`    |  t.float  |      not null, indexed    |
  
 index on `name`, `unique: true`
 <br/>
@@ -41,7 +44,6 @@ index on `price`
 |``company_id``|  integer  | not null, indexed, foreign key, unique |
 |``watcher_id``|  integer  | not null, indexed, foreign key, unique |
 |  ``user_id`` |  integer  | not null, indexed, foreign key, unique |
-|  ``ticker``  |  string   | not null, indexed, foreign key, unique |
 |``created_at``|  datetime |                not null                |
 |``updated_at``|  datetime |                not null                |
 
