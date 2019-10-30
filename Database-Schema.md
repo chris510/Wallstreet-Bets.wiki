@@ -21,7 +21,7 @@ index on `session_token`, `unique: true`
 
 ### `portfolio`
 
-### `companies`
+### `stocks`
 | **column name** | **data type** |    **details**    |
 |:-----------:|:---------:|:-------------------------:|
 |    `id`     |   integer |   not null, primary key   |
@@ -37,28 +37,29 @@ index on `ticker`, `unique: true`
 index on `price`
 <br/>
 
-### `watchlists`
+### `watch`
 |**column name**|**data type**|           **details**               |
 | :-----------:|:---------:|:--------------------------------------:|
 |    `id`      |  integer  |          not null, primary key         |
-|``company_id``|  integer  | not null, indexed, foreign key, unique |
+| ``stock_id`` |  integer  | not null, indexed, foreign key, unique |
 |``watcher_id``|  integer  | not null, indexed, foreign key, unique |
 |  ``user_id`` |  integer  | not null, indexed, foreign key, unique |
 |``created_at``|  datetime |                not null                |
 |``updated_at``|  datetime |                not null                |
 
-index on `company_id` references `company`
+index on `stock_id` references a `stock`
 <br/>
 index on `watcher_id` references a watching `user`
 <br/>
 index on `user_id` references a `user`
 
-### `transactions`
+### `order`
 | **column name**|**data type** |         **details**         |
 |:--------------:|:---------:|:------------------------------:|
 |      `id`      |  integer  |      not null, primary key     |
 |    `user_id`   |  integer  | not null, indexed, foreign key |
-|  `company_id`  |  integer  | not null, indexed, foreign key |
+|    `stock_id`  |  integer  | not null, indexed, foreign key |
+|  `order_type`  |  string   |            not null            |
 |     `date`     |    date   |            not null            |
 |`purchase_price`|   float   |            not null            |
 |   `quantity`   |  integer  |            not null            |
@@ -67,5 +68,5 @@ index on `user_id` references a `user`
 
 index on `user_id` references `user`
 <br/>
-index on `company_id` references `company`
+index on `stock_id` references `stock`
 <br/>
