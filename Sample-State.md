@@ -1,7 +1,6 @@
-```javascript
 {
   entities: {
-    companies: {
+    stocks: {
       1: {
         id: 1,
         name: Apple,
@@ -25,9 +24,21 @@
       }
     },
     users: {
-      id: 14, 
-      username: 'chris510'
-      
+      14. {
+        id: 14, 
+        username: 'chris123'
+      },
+      17. {
+        id: 17,
+        username: 'hello456'
+      }
     }
+    ui: {
+      loading: true / false
+    },
+    errors: {
+      login: ["Incorrect username/password combination"]
+    },
+    session: { currentUserId: 2 }
   }
 }
