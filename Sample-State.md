@@ -1,3 +1,4 @@
+``` javascript
 {
   entities: {
     stocks: {
@@ -39,6 +40,9 @@
     errors: {
       login: ["Incorrect username/password combination"]
     },
-    session: { currentUserId: 2 }
+    session: { 
+      currentUserId: 2 
+    } 
   }
 }
+```
