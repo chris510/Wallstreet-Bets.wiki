@@ -12,7 +12,7 @@
 
 ### `stocks`
 - `GET /api/stocks` - Returns relevant stocks
-- `GET /api/stocks/:id` - Returns a Stocks information
+- `GET /api/stocks/:id` - Returns a Stocks information (Could also be `/api/stocks/ticker`)?
 
 ### `watch`
 - `GET /api/watch` - Shows the user's watchlist
