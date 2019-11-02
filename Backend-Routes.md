@@ -23,5 +23,6 @@
 ### `order`
 - `GET /api/order` - Returns the user's submitted orders
 - `POST /api/order` - Creates a buy/sell order by the user
+- `POST /api/order/:id` - Returns a specific order
 
 
