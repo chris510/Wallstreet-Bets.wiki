@@ -1,4 +1,6 @@
-## User Account Log In/Sign Up, Demo Log In
+## Heroku
+- Push App to Heroku
+## User Account Log In/Sign Up, Demo Log In (With Authentication)
 - User is able to sign up and log in.
 - User is able to access web app using demo log in.
 - User can't access features unless logged in.
@@ -17,3 +19,4 @@
 ## Asset/Stock Search
 - Users can search for specific stocks.
 - As users type in the search bar, drop down will show showing suggested stocks that are constantly being auto-populated
+## Production README
