@@ -9,6 +9,9 @@
 | `session_token` |   string  | nut null, indexed, unique |
 |    `balance`    |   integer |          not null         |
 |`portfolio_value`|   integer |          not null         |
+|   `first_name`  |  string   |                           |
+|   `last_name`   |  string   |                           |
+|     `email`     |   string  |                           |
 |   `created_at`  |  datetime |          not null         |
 |   `updated_at`  |  datetime |          not null         |
 
