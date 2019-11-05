@@ -1,4 +1,4 @@
-## Heroku (~1 Day)
+## Heroku (~0.5 Day)
 - Push App to Heroku
 ## User Account Log In/Sign Up, Demo Log In (With Authentication) ~(2 Days)
 - User is able to sign up and log in.
@@ -19,5 +19,5 @@
 ## Asset/Stock Search (~1 Day)
 - Users can search for specific stocks
 - As users type in the search bar, drop down will show showing suggested stocks that are constantly being auto-populated
-## Production README
+## Production README (~0.5 Day)
 - Summary of basic information regarding app
