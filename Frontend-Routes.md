@@ -9,16 +9,14 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/` (when not logged in)
   * Splash
-* `/` (when logged in)
-  * Portfolio
-  * WatchList
-  * Search
 * `/login`
   * SessionForm
 * `/signup`
   * SessionForm
-* `/users/:userId`
-  * ProfileComponent
+* `/users/:userId` or `/` (when logged in)
+  * * Portfolio
+  * WatchList
+  * Search
   * StockIndex
   * StockIndexItem
 * `/stocks/:stockId`
