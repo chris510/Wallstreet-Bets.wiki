@@ -7,22 +7,15 @@
 |     `email`     |   string  |          not null         |
 |`password_digest`|   string  | not null, indexed, unique |
 | `session_token` |   string  | nut null, indexed, unique |
-|    `balance`    |   integer |          not null         |
-|`portfolio_value`|   integer |          not null         |
 |   `first_name`  |  string   |                           |
 |   `last_name`   |  string   |                           |
 |     `email`     |   string  |                           |
 |   `created_at`  |  datetime |          not null         |
 |   `updated_at`  |  datetime |          not null         |
 
-index on `username`, `unique: true`
-<br/>
-index on `email`, `unique: true` 
-<br/>
-index on `session_token`, `unique: true`
-<br/>
-
-### `portfolio`
+* index on `username`, `unique: true`
+* index on `email`, `unique: true` 
+* index on `session_token`, `unique: true`
 
 ### `stocks`
 | **column name** | **data type** |    **details**    |
@@ -33,12 +26,9 @@ index on `session_token`, `unique: true`
 |`description`|   string  |          not null         |
 |  `price`    |  t.float  |      not null, indexed    |
  
-index on `name`, `unique: true`
-<br/>
-index on `ticker`, `unique: true` 
-<br/>
-index on `price`
-<br/>
+* index on `name`, `unique: true`
+* index on `ticker`, `unique: true` 
+* index on `price`
 
 ### `watch`
 |**column name**|**data type**|           **details**               |
@@ -50,22 +40,16 @@ index on `price`
 |``created_at``|  datetime |                not null                |
 |``updated_at``|  datetime |                not null                |
 
-index on `stock_id` references a `stock`
-<br/>
-index on `watcher_id` references a watching `user`
-<br/>
-index on `user_id` references a `user`
+* index on `stock_id` references a `stock`
+* index on `watcher_id` references a watching `user`
+* index on `user_id` references a `user`
 
-### `order`
+### `prices`
 | **column name**|**data type** |         **details**         |
 |:--------------:|:---------:|:------------------------------:|
 |      `id`      |  integer  |      not null, primary key     |
-|    `user_id`   |  integer  | not null, indexed, foreign key |
-|    `stock_id`  |  integer  | not null, indexed, foreign key |
-|  `order_type`  |  string   |            not null            |
-|     `date`     |    date   |            not null            |
-|`purchase_price`|   float   |            not null            |
-|   `quantity`   |  integer  |            not null            |
+|   `stock_id`   |  integer  | not null, indexed, foreign key |
+|    `price`      |  float   | not null, indexed, foreign key |
 |  `created_at`  |  datetime |            not null            |
 |  `updated_at`  |  datetime |            not null            |
 
