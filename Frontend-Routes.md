@@ -14,7 +14,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * SessionForm
 * `/users/:userId` or `/` (when logged in)
-  * * Portfolio
+  * Portfolio
   * WatchList
   * Search
   * StockIndex
