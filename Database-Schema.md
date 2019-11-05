@@ -49,10 +49,11 @@
 |:--------------:|:---------:|:------------------------------:|
 |      `id`      |  integer  |      not null, primary key     |
 |   `stock_id`   |  integer  | not null, indexed, foreign key |
-|    `price`      |  float   | not null, indexed, foreign key |
-|  `created_at`  |  datetime |            not null            |
-|  `updated_at`  |  datetime |            not null            |
-
+|    `price`     |   float   |          not null              |
+|    `date`      |   date    |           not null             |
+|  `created_at`  |  datetime |           not null             |
+|  `updated_at`  |  datetime |           not null             |
+ 
 index on `user_id` references `user`
 <br/>
 index on `stock_id` references `stock`
