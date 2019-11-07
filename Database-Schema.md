@@ -23,9 +23,7 @@
 |    `id`     |   integer |   not null, primary key   |
 |   `name`    |   string  | not null, indexed, unique |
 |  `ticker`   |   string  | not null, indexed, unique |
-|`description`|   string  |          not null         |
-|  `price`    |  t.float  |      not null, indexed    |
- 
+
 * index on `name`, `unique: true`
 * index on `ticker`, `unique: true` 
 * index on `price`
