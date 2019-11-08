@@ -1,3 +1,5 @@
+**Robinhood clone that allows the users to access trades of the stock market**
+
 ## Heroku (~0.5 Day)
 - Push App to Heroku
 ## User Account Log In/Sign Up, Demo Log In (With Authentication) ~(2 Days)
