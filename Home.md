@@ -1,4 +1,4 @@
-### Temporary Link: [Robinhood Clone](https://roho.herokuapp.com/)
+### Temporary Link: [Wallstreet Bets](https://wallstreet-bets.herokuapp.com/)
 ## Design Documents
 - [MVP List](https://github.com/chris510/FSP/wiki/MVP-List)
 - [Schema](https://github.com/chris510/FSP/wiki/Database-Schema)
